@@ -1,8 +1,8 @@
-# 🛡️ AWS Honeypot Project - Cowrie Deployment
+#  AWS Honeypot Project - Cowrie Deployment
 
 Ce projet présente le déploiement d'un Honeypot SSH de type "Medium Interaction" utilisant **Cowrie** sur une instance **AWS EC2**. L'objectif est d'intercepter les attaques par force brute et d'analyser les vecteurs d'attaque automatisés.
 
-## 📋 Architecture Technique
+##  Architecture Technique
 - **Serveur** : Instance AWS EC2 (Ubuntu 24.04 LTS).
 - **Réseau** : Redirection NAT via IPTables (Port 22 -> 2222).
 - **Isolation** : Utilisateur système dédié et environnement virtuel Python.
@@ -24,7 +24,7 @@ sudo apt install git python3-virtualenv libssl-dev libffi-dev build-essential -y
 
 **Bloc 3 : Mise en place de Cowrie**
 ```markdown
-## 🔒 2. Installation et Isolation du Honeypot
+##  2. Installation et Isolation du Honeypot
 
 ### Création de l'utilisateur restreint
 ```bash
@@ -41,7 +41,7 @@ pip install --editable .
 
 **Bloc 4 : Activation et Logs**
 ```markdown
-## ⚙️ 3. Configuration et Activation
+##  3. Configuration et Activation
 ```bash
 cp etc/cowrie.cfg.dist etc/cowrie.cfg
 cowrie start
